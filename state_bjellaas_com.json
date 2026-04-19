@@ -1,0 +1,120 @@
+{
+  "visited": [
+    "http://bjellaas.com/wp-content/uploads/2014/01/1260785_84481055-300x195.jpg",
+    "https://bjellaas.com/tjenester/app-og-plugin/personvernerklaering-for-neste-ut-next-up/",
+    "https://bjellaas.com/tjenester/",
+    "https://bjellaas.com/tjenester/kirkemedia/",
+    "https://bjellaas.com/tjenester/app-og-plugin/",
+    "https://bjellaas.com/tjenester/salgsbetingelser-for-bjellaas-media/",
+    "https://bjellaas.com/referanser/",
+    "https://bjellaas.com/",
+    "https://bjellaas.com/tjenester/webdesign/",
+    "https://bjellaas.com/om-firma/",
+    "https://bjellaas.com/kontakt/",
+    "https://bjellaas.com",
+    "https://bjellaas.com/wp-content/uploads/2014/11/0042.jpg",
+    "https://bjellaas.com/ansatte/",
+    "https://bjellaas.com/tjenester/php-programmering/",
+    "https://bjellaas.com/tjenester/webmaster/"
+  ],
+  "queue": [],
+  "results": [
+    {
+      "url": "https://bjellaas.com",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 0
+    },
+    {
+      "url": "http://bjellaas.com/wp-content/uploads/2014/01/1260785_84481055-300x195.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/app-og-plugin/personvernerklaering-for-neste-ut-next-up/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/kirkemedia/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/app-og-plugin/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/salgsbetingelser-for-bjellaas-media/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/referanser/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/webdesign/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/om-firma/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/kontakt/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/wp-content/uploads/2014/11/0042.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/ansatte/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/php-programmering/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    {
+      "url": "https://bjellaas.com/tjenester/webmaster/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "depth": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,57 @@
+
+        <!DOCTYPE html>
+        <html lang="no">
+        <head>
+            <meta charset="UTF-8">
+            <title>SpiderWebCrawling Rapport</title>
+            <link href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f9; }
+                h1, h2 { color: #333; }
+                .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+                .status-200 { color: green; font-weight: bold; }
+                .status-err { color: red; font-weight: bold; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>SpiderWebCrawling Rapport</h1>
+                <p>Totalt besøkt: 16 | Totalt antall feil: 0</p>
+                
+                <h2>Vellykkede forespørsler</h2>
+                <table id="resultsTable" class="display" style="width:100%">
+                    <thead>
+                        <tr>
+                            <th>URL</th>
+                            <th>Status</th>
+                            <th>Innholdstype</th>
+                            <th>Dybde</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+            <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+            <script>
+                const resultsData = [{"url": "https://bjellaas.com", "status": 200, "type": "text/html; charset=UTF-8", "depth": 0}, {"url": "http://bjellaas.com/wp-content/uploads/2014/01/1260785_84481055-300x195.jpg", "status": 200, "type": "image/jpeg", "depth": 1}, {"url": "https://bjellaas.com/tjenester/app-og-plugin/personvernerklaering-for-neste-ut-next-up/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/kirkemedia/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/app-og-plugin/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/salgsbetingelser-for-bjellaas-media/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/referanser/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/webdesign/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/om-firma/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/kontakt/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/wp-content/uploads/2014/11/0042.jpg", "status": 200, "type": "image/jpeg", "depth": 1}, {"url": "https://bjellaas.com/ansatte/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/php-programmering/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}, {"url": "https://bjellaas.com/tjenester/webmaster/", "status": 200, "type": "text/html; charset=UTF-8", "depth": 1}];
+                
+                $(document).ready(function() {
+                    $('#resultsTable').DataTable({
+                        data: resultsData,
+                        columns: [
+                            { data: 'url', render: function(data) { return '<a href="'+data+'" target="_blank">'+data+'</a>'; } },
+                            { data: 'status', render: function(data) { 
+                                return data == 200 ? '<span class="status-200">'+data+'</span>' : '<span class="status-err">'+data+'</span>'; 
+                            } },
+                            { data: 'type' },
+                            { data: 'depth' }
+                        ],
+                        pageLength: 50
+                    });
+                });
+            </script>
+        </body>
+        </html>
+        
